@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: tempail-scraper
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    restart: unless-stopped
